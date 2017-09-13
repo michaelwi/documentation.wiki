@@ -1,4 +1,5 @@
 # Q Programs in InfoTrax
+These programs are hit by our API calls and "Make it so".
 ### qacctiq
 ### qaddress
 ### qapp
